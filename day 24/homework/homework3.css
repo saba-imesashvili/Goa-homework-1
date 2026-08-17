@@ -1,0 +1,14 @@
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 10px;
+
+}
+
+p {
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    
+}
