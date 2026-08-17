@@ -1,0 +1,36 @@
+table{
+    border-collapse:collapse;
+    width:700px;
+    text-align:center;
+    font-family:Arial;
+}
+
+th,td{
+    border:1px solid gray;
+    padding:10px;
+}
+
+th{
+    background:#d9d9d9;
+}
+
+
+tr:nth-child(even){
+    background:#eeeeee;
+}
+
+
+tr:nth-child(odd){
+    background:white;
+}
+
+
+tr:first-child{
+    background:#d0d0d0;
+    font-weight:bold;
+}
+
+
+tr:hover{
+    background:#bde5ff;
+}

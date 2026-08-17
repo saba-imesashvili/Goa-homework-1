@@ -1,0 +1,6 @@
+.circle {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: radial-gradient(er, yellow 10%, orange 50%,  red 100%);
+}

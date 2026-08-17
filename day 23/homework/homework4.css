@@ -1,0 +1,18 @@
+
+.red-box {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    z-index: 2;
+}
+
+.blue-box {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    left: 50px;
+    top: 50px;
+    z-index: 1;
+}

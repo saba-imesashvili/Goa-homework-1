@@ -1,0 +1,18 @@
+.product-card {
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: lightgray;
+    width: 300px;
+    padding: 15px;
+    margin: 20px auto;
+}
+
+p {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+.price {
+    font-size: 28px;
+}

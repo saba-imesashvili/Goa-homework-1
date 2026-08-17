@@ -1,0 +1,63 @@
+/* text-align - გამოიყენება ტექსტის გასასწორებლად.
+left - მარცხნივ
+right - მარჯვნივ
+center - შუაში
+justify - ტექსტს ორივე მხარეს ასწორებს
+*/
+
+/* text-decoration-line - განსაზღვრავს ხაზის ტიპს.
+underline - ქვედა ხაზი
+overline - ზედა ხაზი
+line-through - გადახაზული ტექსტი
+*/
+
+/* text-decoration-color - ცვლის ტექსტის ხაზის ფერს.
+მაგალითად: red, blue, green და ა.შ.
+*/
+
+/* text-decoration-style - განსაზღვრავს ხაზის სტილს.
+solid - ჩვეულებრივი
+dashed - წყვეტილი
+dotted - წერტილოვანი
+double - ორმაგი
+*/
+
+/* text-decoration - აერთიანებს:
+text-decoration-line
+text-decoration-color
+text-decoration-style
+ერთ კუთვნილებაში.
+*/
+
+/* text-shadow - ტექსტს ამატებს ჩრდილს.
+პირველი მნიშვნელობა - ჰორიზონტალური პოზიცია
+მეორე - ვერტიკალური პოზიცია
+მესამე - დაბლარვა
+მეოთხე - ფერი
+*/
+
+
+
+* text-align *
+text-align center
+text-align right
+
+
+text-decoration-line underline
+text-decoration-line line-through
+
+
+text-decoration-color red
+text-decoration-color blue
+
+
+text-decoration-style dotted
+text-decoration-style double
+
+
+text-decoration underline red solid
+text-decoration line-through blue dashed
+
+
+text-shadow 2px 2px 5px red
+text-shadow 3px 3px 6px blue

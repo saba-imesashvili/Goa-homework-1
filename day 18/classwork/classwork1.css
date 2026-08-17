@@ -1,0 +1,13 @@
+div {
+    color: white;
+    background-color: lightgreen;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.red-text {
+    color: red;
+}

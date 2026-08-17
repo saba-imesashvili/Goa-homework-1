@@ -1,0 +1,19 @@
+button:hover{
+    background: blue;
+}
+
+p:hover{
+    color: red;
+}
+
+div:hover{
+    background: green;
+}
+
+img:hover{
+    opacity: 0.5;
+}
+
+a:hover{
+    text-decoration: underline;
+}

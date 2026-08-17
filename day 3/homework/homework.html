@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combined HTML Assignments</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4; /* LEVEL 16: background-color */
+            color: #333;              /* LEVEL 16: color */
+            padding: 20px;
+        }
+
+        /* სტილების მემკვიდრეობის (Inheritance) საჩვენებლად: 
+           ქვემოთ მოცემული სექციის შვილები ავტომატურად მიიღებენ ტექსტის ცენტრირებას და ფერს */
+        .inheritance-container {
+            text-align: center;       /* LEVEL 16: text-align */
+            color: darkblue;
+            background-color: #e0f7fa;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+        }
+
+        .custom-p {
+            font-size: 16px;          /* LEVEL 16: font-size */
+            line-height: 1.6;
+        }
+
+        .btn-style {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="card">
+        <h1>მანქანების სამყარო (H1 სათაური)</h1>
+        <h2>სუპერკარები (H2 სათაური)</h2>
+        <h3>ელექტრო მანქანები (H3 სათაური)</h3>
+
+        <p class="custom-p">ეს არის პირველი პარაგრაფი მანქანების შესახებ, სადაც განვიხილავთ თანამედროვე ინდუსტრიას.</p>
+        <p class="custom-p">მეორე პარაგრაფი ეხება ელექტრო ძრავების უპირატესობებსა და ეკოლოგიურობას.</p>
+        <p class="custom-p">მესამე პარაგრაფი აღწერს სპორტული ავტომობილების სიჩქარესა და დიზაინს.</p>
+
+        <img src="bmw.jpg" alt="BMW Car" width="200">
+        <img src="audi.jpg" alt="Audi Car" width="200">
+        <img src="tesla.jpg" alt="Tesla Car" width="200">
+
+        <br><br>
+        <button class="btn-style">ყიდვა</button>
+        <button class="btn-style">დეტალები</button>
+        <button class="btn-style">ტესტ დრაივი</button>
+    </section>
+
+    <section class="card">
+        <h2>ნავიგაცია და ბმულები (Level 06)</h2>
+        <ul>
+            <li><a href="https://www.youtube.com" target="_blank">გადასვლა YouTube-ზე</a></li>
+            <li><a href="https://mail.google.com" target="_blank">გადასვლა Gmail-ზე</a></li>
+            <li><a href="https://www.sololearn.com" target="_blank">გადასვლა Sololearn-ზე</a></li>
+            <li><a href="https://www.wikipedia.org" target="_blank">გადასვლა Wikipedia-ზე</a></li>
+            <li><a href="#registration-section">შიდა ბმული რეგისტრაციაზე</a></li>
+        </ul>
+
+        <h3>სტრუქტურირებული სიები:</h3>
+        <ol>
+            <li>პირველი პუნქტი (Ordered List)</li>
+            <li>მეორე პუნქტი</li>
+        </ol>
+        <ul>
+            <li>პუნქტი ა (Unordered List)</li>
+            <li>პუნქტი ბ</li>
+        </ul>
+    </section>
+
+    <section class="card" id="registration-section">
+        <h2>სარეგისტრაციო ფორმა (Level 12)</h2>
+        <form action="#" method="POST">
+            <label>სახელი:</label>
+            <input type="text" placeholder="შეიყვანეთ სახელი" required><br><br>
+
+            <label>გვარი:</label>
+            <input type="text" placeholder="შეიყვანეთ გვარი" required><br><br>
+
+            <label>ტელეფონი:</label>
+            <input type="tel" placeholder="599XXXXXX" required><br><br>
+
+            <label>პაროლი:</label>
+            <input type="password" placeholder="შეიყვანეთ პაროლი" required><br><br>
+
+            <label>ელ-ფოსტა:</label>
+            <input type="email" placeholder="example@gmail.com" required><br><br>
+
+            <label>დაბადების თარიღი:</label>
+            <input type="date" required><br><br>
+
+            <label>პროფილის სურათი:</label>
+            <input type="file" required><br><br>
+
+            <label>კმაყოფილების დონე (Range):</label>
+            <input type="range" min="1" max="100"><br><br>
+
+            <label>
+                <input type="checkbox" required> ვეთანხმები წესებსა და პირობებს
+            </label><br><br>
+
+            <button type="submit" class="btn-style">გაგზავნა (Submit)</button>
+        </form>
+    </section>
+
+    <section class="card">
+       
+        
+        <h3>ჩამოსაშლელი მენიუ - ხილი:</h3>
+        <select name="fruits_menu">
+            <option value="apple">ვაშლი</option>
+            <option value="banana">ბანანი</option>
+            <option value="orange">ფორთოხალი</option>
+            <option value="kiwi">კივი</option>
+            <option value="strawberry">მარწყვი</option>
+        </select>
+
+       
+        <video width="200" controls><source src="movie1.mp4" type="video/mp4"></video>
+        <video width="200" controls autoplay muted><source src="movie2.mp4" type="video/mp4"></video>
+        <video width="200" controls loop><source src="movie3.mp4" type="video/mp4"></video>
+        <video width="200" autoplay muted loop><source src="movie4.mp4" type="video/mp4"></video>
+        <video width="200" controls muted><source src="movie5.mp4" type="video/mp4"></video>
+
+        <h3>აუდიოები (3 ცალი სხვადასხვა ატრიბუტით):</h3>
+        <audio controls><source src="audio1.mp3" type="audio/mpeg"></audio><br>
+        <audio controls loop><source src="audio2.mp3" type="audio/mpeg"></audio><br>
+        <audio autoplay muted controls><source src="audio3.mp3" type="audio/mpeg"></audio>
+    </section>
+
+    <section class="card">
+        <h2>CSS სტილების დემონსტრირება (Level 16)</h2>
+        
+        <div style="color: red; background-color: yellow; text-align: right; font-size: 20px;">
+            ეს არის Div თეგი Inline სტილებით.
+        </div>
+
+        <div class="inheritance-container">
+            <h4>ეს სათაური მემკვიდრეობით იღებს ცენტრირებას</h4>
+            <p>ეს პარაგრაფიც ავტომატურად გაცენტრდა და გახდა მუქი ლურჯი მშობელი კლასისგან.</p>
+        </div>
+    </section>
+
+</body>
+</html>

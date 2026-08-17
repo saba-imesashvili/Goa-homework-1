@@ -1,0 +1,43 @@
+body {
+    background-color: #dcdcdc;
+    font-family: Arial, sans-serif;
+}
+
+.register-box {
+    width: 350px;
+    margin: 30px auto;
+    background-color: #eeeeee;
+    padding: 25px;
+    border: 1px solid gray;
+}
+
+h1 {
+    text-align: center;
+    color: #555;
+}
+
+p {
+    text-align: center;
+    color: gray;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    box-sizing: border-box;
+}
+
+.check {
+    margin-top: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    font-size: 18px;
+}

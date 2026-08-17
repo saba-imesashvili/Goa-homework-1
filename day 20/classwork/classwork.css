@@ -1,0 +1,28 @@
+h1 {
+    text-align: center;
+}
+
+p {
+    text-align: left;
+}
+
+div {
+    text-align:  right;
+}
+
+-----------
+
+
+h2 {
+    text-decoration: underline;
+
+}
+
+
+a {
+    text-decoration: none;
+}
+
+p {
+    text-decoration: line-through;
+}

@@ -1,0 +1,55 @@
+body {
+    background-color: lightgray;
+    text-align: center;
+}
+
+.title1 {
+    text-shadow: 3px 3px 5px red;
+}
+
+.title2 {
+    text-shadow: 3px 3px 5px blue;
+}
+
+.title3 {
+    text-shadow: 3px 3px 5px green;
+}
+
+.p1 {
+    text-decoration-line: underline;
+    text-decoration-color: red;
+    text-decoration-style: solid;
+}
+
+.p2 {
+    text-decoration-line: overline;
+    text-decoration-color: blue;
+    text-decoration-style: dotted;
+}
+
+.p3 {
+    text-decoration-line: line-through;
+    text-decoration-color: green;
+    text-decoration-style: dashed;
+}
+
+.p4 {
+    text-decoration: underline purple double;
+}
+
+.p5 {
+    text-decoration: overline orange wavy;
+}
+
+img {
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 18px;
+    text-shadow: 1px 1px 2px gray;
+}

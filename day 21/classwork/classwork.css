@@ -1,0 +1,5 @@
+.liner{
+    width: 300px;
+    height: 200px;
+    background: linear-gradient(red 0%, orange 30%, yellow 60%, blue 10%);
+}

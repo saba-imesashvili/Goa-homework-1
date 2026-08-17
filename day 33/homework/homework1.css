@@ -1,0 +1,16 @@
+.box1 {
+    width: 300px;
+    padding: 40px;
+    border: 10px solid red;
+    background-color: lightblue;
+    margin: 20px;
+}
+
+.box2 {
+    width: 300px;
+    padding: 40px;
+    border: 10px solid red;
+    box-sizing: border-box;
+    background-color: lightgreen;
+    margin: 20px;
+}
