@@ -1,0 +1,44 @@
+html {
+    font-size: 16px;
+}
+
+.box-container {
+    font-size: 20px;
+}
+
+.box-rem {
+    border: 2px solid blue;
+    padding: 1rem;
+}
+
+.box-rem p {
+    font-size: 1.5rem;
+}
+
+.box-rem span {
+    font-size: 1rem;
+}
+
+.box-em {
+    border: 2px solid green;
+    padding: 1em;
+}
+
+.box-em p {
+    font-size: 1.5em;
+}
+
+.box-em span {
+    font-size: 1em;
+}
+
+        /*
+        rem ყოველთვის html ელემენტის font-size-ს ეყრდნობა.
+        ამიტომ rem-ის ზომა იერარქიის გაღრმავებისას
+        არ იცვლება მშობელი ელემენტების font-size-ის მიხედვით.
+
+        em კი ზომას იღებს მშობელი ელემენტის font-size-დან.
+        ამიტომ, თუ იერარქიაში რამდენიმე ელემენტს აქვს em,
+        მათი ზომები ერთმანეთზე მოქმედებს და შეიძლება
+        ზომა თანდათან გაიზარდოს ან შემცირდეს.
+        */

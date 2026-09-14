@@ -1,0 +1,48 @@
+/* 1 */
+:a[type ="blank"] {
+    color: green;
+    background-color: black;
+
+}
+/* 2 */
+:a[type ="blank"] {
+    color: red;
+    background-color: blue;
+    border: 0vh;
+}
+/* 3 */
+:a[class="ABC"] {
+    background-color: purple;
+    color: white;
+    border: 2 px solid black;
+}
+/* 4 */
+:img[src="https"] {
+    width: 100px;
+    height: 100px;
+}
+
+/* 5 */
+:input {
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+:input[type="text"] {
+    color: greenyellow;
+    background-color: black;
+
+}
+
+:input[type="number"] {
+    color: black;
+    background-color: red;
+}
+
+:input[type="email"] {
+    color: blue;
+    background-color: white;
+}

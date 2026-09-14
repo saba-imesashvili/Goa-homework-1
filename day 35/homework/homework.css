@@ -1,0 +1,28 @@
+html {
+    font-size: 16px;
+}
+
+.card {
+    width: 80vw;
+    max-width: 500px;
+    padding: 2rem;
+    margin: 2rem auto;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.card-title {
+    font-size: 2rem;
+}
+
+.card-text {
+    font-size: 1rem;
+}
+
+.booton {
+    font-size: 1rem;
+    padding: 0.5em 1.5em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

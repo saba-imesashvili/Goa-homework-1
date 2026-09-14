@@ -1,0 +1,12 @@
+input[type="number"] {
+    background-color: red;
+}
+
+img[alt] {
+    border: 5px solid white;
+}
+
+a[href^="https://"] {
+    color: green;
+    background-color: black;
+} 

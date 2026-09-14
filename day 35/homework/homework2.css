@@ -1,0 +1,15 @@
+p {
+    color: red;
+}
+
+#main-content .text {
+    color: blue;
+}
+
+.wrapper #special-text {
+    color: orange;
+}
+
+div.wrapper p.highlight {
+    color: purple !important;
+}
