@@ -1,0 +1,72 @@
+img {
+    width: 200px;
+    float: left;
+    margin-right: 20px;
+}
+
+
+/* 3 */
+.container {
+    display: flow-root;
+}
+
+img {
+    float: left;
+    width: 200px;
+}
+
+/* animation-name
+animation-duration
+animation-timing-function
+animation-delay
+animation-iteration-count
+animation-direction
+animation-fill-mode
+animation-play-state */
+
+
+
+body {
+    margin: 0;
+    background: #87CEEB;
+    overflow: hidden;
+}
+
+.road {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 180px;
+    background: #333;
+}
+
+.line {
+    position: absolute;
+    top: 80px;
+    width: 100%;
+    height: 10px;
+    background: white;
+}
+
+.car {
+     position: absolute;
+    bottom: 90px;
+    left: 50px;
+     width: 250px;
+    cursor: pointer;
+}
+
+.car:hover {
+    animation: drive 3s linear forwards;
+}
+
+@keyframes drive {
+from {
+    left: 50px;
+}
+
+to {
+    left: calc(100% - 300px);
+    }
+}
+    

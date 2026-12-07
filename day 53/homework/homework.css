@@ -1,0 +1,61 @@
+h1 {
+    font-size: 22px;
+    color: antiquewhite;
+}
+
+@media (min-width: 600px) and (max-width: 1023px) {
+h1 {
+    font-size: 30px;
+    color: darkgreen;
+}
+}
+
+@media (min-width: 1024px) {
+h1 {
+    font-size: 40px;
+    color: black;
+}
+}
+
+.banner {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: orange;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+.banner {
+        display: none;
+    }
+}
+
+.card {
+    width: 200px;
+    padding: 30px;
+    margin: 100px auto;
+    text-align: center;
+    background-color: lightblue;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+0% {
+    transform: translateY(0);
+}
+
+50% {
+    transform: translateY(-20px);
+}
+
+100% {
+    transform: translateY(0);
+}
+}

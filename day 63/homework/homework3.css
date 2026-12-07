@@ -1,0 +1,356 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #f5f6f7;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 5px 10px 40px;
+        }
+
+        .error-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            width: 100%;
+            height: 460px;
+            background: linear-gradient(135deg, #e5e1d8, #f7f5ef);
+            border-radius: 30px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.12);
+        }
+
+        .error-number {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+            font-family: Georgia, serif;
+            font-size: 85px;
+            color: #242019;
+            font-weight: normal;
+        }
+
+        .message {
+            position: absolute;
+            top: 107px;
+            width: 100%;
+            z-index: 5;
+            color: #25231f;
+            font-family: Georgia, serif;
+            font-size: 15px;
+        }
+
+        .shelves {
+            position: absolute;
+            top: 0;
+            height: 100%;
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            gap: 5px;
+            padding: 10px 5px;
+        }
+
+        .shelves.left {
+            left: 0;
+        }
+
+        .shelves.right {
+            right: 0;
+        }
+
+        .shelf {
+            width: 100%;
+            height: 12px;
+            background: #827a6e;
+            border: 2px solid #b2a99b;
+            box-shadow: 0 5px 7px rgba(0,0,0,0.25);
+        }
+
+        .books {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-around;
+            height: 75px;
+            width: 100%;
+        }
+
+        .book {
+            width: 25px;
+            height: 65px;
+            background: #25231e;
+            border: 2px solid #514b40;
+            box-shadow: 3px 2px 5px #777;
+            position: relative;
+        }
+
+        .book:nth-child(2n) {
+            height: 50px;
+            background: #b7ad9e;
+        }
+
+        .book:nth-child(3n) {
+            height: 70px;
+            background: #514a40;
+        }
+
+        .book:nth-child(4n) {
+            height: 58px;
+            background: #ddd5c8;
+        }
+
+        .book::after {
+            content: "";
+            position: absolute;
+            left: 4px;
+            right: 4px;
+            top: 8px;
+            height: 2px;
+            background: rgba(255,255,255,0.25);
+        }
+
+        .robot {
+            position: absolute;
+            bottom: 35px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 160px;
+            height: 270px;
+            z-index: 3;
+        }
+
+        .robot-head {
+            width: 85px;
+            height: 75px;
+            background: linear-gradient(145deg, #eee9df, #a9a397);
+            border: 5px solid #aaa397;
+            border-radius: 27px;
+            margin: 0 auto;
+            position: relative;
+            box-shadow: 0 5px 12px #777;
+        }
+
+        .robot-face {
+            position: absolute;
+            inset: 8px;
+            background: #242725;
+            border-radius: 18px;
+        }
+
+        .eye {
+            position: absolute;
+            top: 25px;
+            width: 13px;
+            height: 8px;
+            border-radius: 50%;
+            background: #e6e1d3;
+        }
+
+        .eye.one {
+            left: 16px;
+        }
+
+        .eye.two {
+            right: 16px;
+        }
+
+        .ear {
+            position: absolute;
+            top: 25px;
+            width: 12px;
+            height: 25px;
+            background: #b6afa1;
+            border-radius: 8px;
+        }
+
+        .ear.left {
+            left: -13px;
+        }
+
+        .ear.right {
+            right: -13px;
+        }
+
+        .robot-body {
+            position: relative;
+            margin: 3px auto 0;
+            width: 100px;
+            height: 105px;
+            background: linear-gradient(90deg, #aaa397, #f0ece2, #aaa397);
+            border-radius: 35px 35px 15px 15px;
+            border: 4px solid #999184;
+        }
+
+        .robot-body::before {
+            content: "";
+            position: absolute;
+            width: 45px;
+            height: 30px;
+            top: 10px;
+            left: 24px;
+            background: #ded8cb;
+            border-radius: 50%;
+        }
+
+        .arm {
+            position: absolute;
+            top: 15px;
+            width: 22px;
+            height: 70px;
+            background: #b7b0a3;
+            border-radius: 15px;
+            border: 3px solid #8f887c;
+        }
+
+        .arm.left {
+            left: -20px;
+            transform: rotate(-15deg);
+        }
+
+        .arm.right {
+            right: -20px;
+            transform: rotate(15deg);
+        }
+
+        .robot-book {
+            position: absolute;
+            width: 100px;
+            height: 65px;
+            left: 0;
+            top: 35px;
+            background: linear-gradient(90deg, #b7aea0 50%, #e1d9cb 50%);
+            border: 2px solid #81796d;
+            transform: perspective(100px) rotateX(5deg);
+            box-shadow: 0 5px 8px #777;
+        }
+
+        .robot-book::before {
+            content: "";
+            position: absolute;
+            left: 50%;
+            height: 100%;
+            border-left: 2px solid #81796d;
+        }
+
+        .legs {
+            display: flex;
+            justify-content: space-around;
+            width: 85px;
+            margin: -2px auto 0;
+        }
+
+        .leg {
+            width: 25px;
+            height: 65px;
+            background: linear-gradient(90deg, #888477, #ded8cc);
+            border-radius: 12px;
+            border: 3px solid #8f887c;
+            position: relative;
+        }
+
+        .leg::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            left: -7px;
+            width: 37px;
+            height: 13px;
+            background: #777268;
+            border-radius: 10px;
+        }
+
+        .floating-book {
+            position: absolute;
+            width: 75px;
+            height: 110px;
+            background: #292720;
+            color: #d8c8a4;
+            border: 2px solid #81796c;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 13px;
+            line-height: 1.4;
+            font-family: Georgia, serif;
+            box-shadow: 5px 7px 10px rgba(0,0,0,0.3);
+            z-index: 2;
+        }
+
+        .book-one {
+            left: 10%;
+            top: 75px;
+            transform: rotate(-3deg);
+        }
+
+        .book-two {
+            left: 19%;
+            bottom: 35px;
+            transform: rotate(-15deg);
+            width: 130px;
+            height: 110px;
+        }
+
+        .book-three {
+            right: 20%;
+            top: 175px;
+            transform: rotate(5deg);
+        }
+
+        .book-four {
+            right: 8%;
+            top: 180px;
+            transform: rotate(-5deg);
+        }
+
+        h1 {
+            margin-top: 42px;
+            color: #142c4d;
+            font-size: 46px;
+            font-weight: 800;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                height: 380px;
+                border-radius: 20px;
+            }
+
+            .error-number {
+                font-size: 65px;
+            }
+
+            .message {
+                top: 90px;
+                font-size: 12px;
+            }
+
+            .shelves {
+                width: 27%;
+            }
+
+.robot {
+    transform: translateX(-50%) scale(0.8);
+     transform-origin: bottom center;
+     bottom: 15px;
+}
+
+.floating-book {
+     transform: scale(0.7);
+ }
+
+ h1 {
+    font-size: 30px;
+    margin-top: 35px;
+ }
+}

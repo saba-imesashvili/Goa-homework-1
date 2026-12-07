@@ -1,0 +1,321 @@
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+header {
+
+    background: black;
+
+    color: white;
+
+    padding: 20px 8%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+header h2 {
+
+    color: orange;
+
+}
+
+nav {
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+
+}
+
+nav a:hover {
+
+    color: orange;
+
+}
+
+
+
+.hero {
+
+    height: 450px;
+
+    background: linear-gradient(120deg, navy, royalblue);
+
+    color: white;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.hero h1 {
+
+    font-size: 45px;
+
+    margin-bottom: 20px;
+
+    animation: appear 1s;
+
+    z-index: 1;
+
+}
+
+.hero p {
+
+    margin-bottom: 25px;
+
+    z-index: 1;
+
+}
+
+.hero button {
+
+    padding: 13px 25px;
+
+    background: orange;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    z-index: 1;
+
+}
+
+.hero button:hover {
+
+    background: white;
+
+    transform: scale(1.1);
+
+}
+
+/* Animated Circles */
+
+.circle {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    background: #ffffff30;
+
+    animation: move 3s infinite alternate;
+
+}
+
+.circle1 {
+
+    width: 120px;
+
+    height: 120px;
+
+    top: 30px;
+
+    left: 10%;
+
+}
+
+.circle2 {
+
+    width: 150px;
+
+    height: 150px;
+
+    bottom: 20px;
+
+    right: 10%;
+
+    animation-delay: 1s;
+
+}
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(50px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+@keyframes move {
+
+    from {
+
+        transform: translateY(0);
+
+    }
+
+    to {
+
+        transform: translateY(-40px);
+
+    }
+
+}
+
+@keyframes rotate {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+
+section {
+
+    padding: 60px 8%;
+
+    text-align: center;
+
+}
+
+.services {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+.card {
+
+    background: white;
+
+    padding: 30px;
+
+    width: 220px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px #0002;
+
+    transition: 0.3s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    background: #e5eaff;
+
+}
+
+
+#about {
+
+    background: lightgray;
+
+}
+
+
+
+footer {
+
+    background: black;
+
+    color: white;
+
+    padding: 30px;
+
+    text-align: center;
+
+}
+
+
+
+@media (max-width: 600px) {
+
+    header {
+
+        flex-direction: column;
+
+        gap: 20px;
+
+    }
+
+    nav {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    .hero h1 {
+
+        font-size: 30px;
+
+    }
+
+}

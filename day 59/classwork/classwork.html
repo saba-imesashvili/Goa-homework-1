@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ჩემი ჰობი</title>
+    <style>
+    .box {
+        width: 200px;
+        height: 100px;
+        background-color: red;
+    }
+
+    body:has(input:focus) .box {
+        background-color: green;
+    }
+    </style>
+</head>
+<body>
+    <h1>ჩემი ჰობი</h1>
+<details>
+    <summary>ჩემი ინფორმაცია</summary>
+    <p>ჩემი ჰობი არის პროგრამირება. მიყვარს ახალი კოდების წერა და სხვადასხვა რაღაცეების შექმნა</p>
+</details>
+
+<!-- 2. რისთვის გამოიტენება contenteable ახსენით კომენტარებით და მოიყვანეთ 1 მაგალითი -->
+<!-- გამოიყენება იმისთვის რომ მომხმარებელმა ტექსტი შეცვალოს -->
+
+<p contenteditable="true"></p>
+
+<!-- 3. კომენტარის სახით დაწერეთ რა აქვს მინუსი contenteable და როგორ შეიძლება რო გამოვასწოროთ  -->
+
+<!-- მინუსი ის აქვს რომ მომხმარებელს შეუძლია შეცვალოს ტექსტი
+გამოსვალი ის აქვს რომ გამოვიყენოთ javascript და შევინახოთ ცვლილებები -->
+
+<!-- 4. შექმენით HTML ფაილი სადაქ იქნება input და div როდესაც ინუთზე მოხდება ფოკუსი div მა უნდა შეიცვალოს ფერი გამოიყენეთ :has  -->
+<input type="text" placeholder="ar vici ra cavwero">
+
+<div class="box"></div>
+
+<!-- 5. შექმენით 2 div ერთი იყოს ჩვეულებრივი და მეორესთან გამოიყენეთ intert ატრიბუტრი და ახსენით რას ცვლილება მოხდა -->
+
+<div>
+    <p>ჩვეულებრივი div</p>
+    <button>click me</button>
+</div>
+
+<div inert="">
+    <p>ეს inert div არის</p>
+    <button>click me</button>
+</div>
+</body>
+</html>

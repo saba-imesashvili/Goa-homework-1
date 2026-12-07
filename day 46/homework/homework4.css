@@ -1,0 +1,15 @@
+.container {
+    display: flex;
+}
+
+
+.item-1
+.item-2
+.item-3 {
+    width: 150px;
+    height: 150px;
+}
+
+.item-2 {
+    flex-grow: 1;
+}

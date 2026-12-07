@@ -1,0 +1,25 @@
+:root {
+    --bg-color: white;
+    --text-color: black;
+    --main-color: blue;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.dark-btnctive{
+    background-color: black;
+    color: white;
+}
+
+body:has:active {
+    background-color: #222;
+    color: white;
+}

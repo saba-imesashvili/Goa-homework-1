@@ -1,0 +1,10 @@
+.container {
+    display: grid;
+    grid-template-columns: auto;
+    gap: 12px;
+}
+
+.box {
+    height: 80px;
+    background-color: #3990ed;
+}

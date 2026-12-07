@@ -1,0 +1,17 @@
+.container {
+    display: flex;
+    
+}
+
+.item-1 {
+    background: red;
+}
+
+.item-2 {
+    background: blue;
+}
+
+.item-3 {
+    background: green;
+    order: -1;
+}

@@ -1,0 +1,15 @@
+button {
+    background: black;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3;
+}
+
+button:hover {
+    background: blue;
+    color: yellow;
+    transform: scale(1.1);
+}
